@@ -1,0 +1,89 @@
+:root {
+    --bg: #f5f7fa;          /* Couleur d’arrière-plan globale */
+    --card: #ffffff;        /* Fond blanc des sections (cartes) */
+    --border: #d1d5db;      /* Bordures grises claires */
+    --text: #111827;        /* Couleur principale du texte (gris foncé) */
+    --muted: #6b7280;       /* Couleur secondaire du texte */
+    --accent: #2563eb;      /* Couleur bleue principale (accent) */
+    --accent-hover: #1e40af;/* Couleur bleue foncée pour le survol */
+    --stripe: #f9fafb;      /* Couleur alternée des lignes de tableau */
+}
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: var(--card);
+    border-radius: 10px;
+    box-shadow: #11182733 0px 4px 10px;
+    padding: 20px;
+}
+h1, h2 {
+    color: var(--accent);
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+.styled-table th {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border: radius 8px;
+    overflow: hidden;
+    text-align: left;
+}
+.stcled-table td{
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+.styled-table tr:nth-of-type(even) {
+    background-color: var(--stripe);
+}
+.styled-table tr:hover {
+    background-color: var(--accent-hover);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+.form-card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top:  40px;
+}
+fieldset{
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
+legendend{
+    font-weight: 600;
+    color: var(--accent);
+    padding: 0 10px;
+}
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+/*chant déroulant et zone de texte*/
+imput[type="text"], 
+input[type="email"],
+imput[type="tel"],
+imput[type="date"],
+section,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
